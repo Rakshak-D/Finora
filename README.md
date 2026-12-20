@@ -64,7 +64,7 @@ An India-first market intelligence platform that transforms headlines into secto
 
 ```bash
 # Clone repository
-git clone <your-repo-url>
+git clone https://github.com/Rakshak-D/Finora.git
 cd Finora
 
 # Create and activate a virtual environment
